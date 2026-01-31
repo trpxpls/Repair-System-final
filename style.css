@@ -1,0 +1,54 @@
+body{
+    font-family:"Google Sans",sans-serif;
+    background:#eef2f5;
+}
+.container{
+    max-width:1300px;
+    margin:20px auto;
+    background:#fff;
+    padding:20px;
+    border-radius:14px;
+}
+h2,h3{margin-top:0}
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:10px;
+}
+input,select,textarea,button{
+    width:100%;
+    padding:8px;
+    font-family:"Google Sans",sans-serif;
+}
+button{cursor:pointer;font-weight:500}
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:15px;
+    font-size:14px;
+}
+th,td{
+    border:1px solid #ccc;
+    padding:6px;
+    text-align:center;
+}
+th{background:#e3f2fd}
+.badge{
+    padding:4px 8px;
+    border-radius:8px;
+    color:white;
+    font-size:12px;
+}
+.done{background:#2e7d32}
+.fixing{background:#f9a825}
+.cancel{background:#c62828}
+.result-box{
+    padding:10px;
+    margin:10px 0;
+    border-radius:10px;
+    font-weight:500;
+}
+.yes{background:#e8f5e9;color:#2e7d32}
+.no{background:#ffebee;color:#c62828}
+.actions button{width:auto;margin:2px}
+ul{text-align:left;margin:5px 0 0 20px}

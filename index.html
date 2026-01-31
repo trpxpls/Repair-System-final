@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<title>ระบบเช็คประวัติซ่อมครุภัณฑ์</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<div class="container">
+<h2>🛠️ ระบบเช็คประวัติซ่อมครุภัณฑ์</h2>
+
+<h3>🔍 เช็คเลขครุภัณฑ์</h3>
+<input id="searchCode" placeholder="กรอกเลขครุภัณฑ์">
+<div id="checkResult"></div>
+
+<hr>
+
+<h3>➕ เพิ่ม / แก้ไข รายการซ่อม</h3>
+<div class="grid">
+<input id="assetCode" placeholder="เลขครุภัณฑ์ *">
+<input id="assetName" placeholder="ชื่อครุภัณฑ์">
+<input id="repairDate" type="date">
+<input id="repairer" placeholder="ผู้ซ่อม">
+<input id="repairCost" type="number" placeholder="ค่าใช้จ่าย">
+<select id="repairStatus">
+<option>กำลังซ่อม</option>
+<option>ซ่อมแล้ว</option>
+<option>ยกเลิก</option>
+</select>
+<textarea id="problem" placeholder="อาการเสีย"></textarea>
+<textarea id="solution" placeholder="วิธีแก้ไข"></textarea>
+</div>
+
+<button id="saveBtn">💾 บันทึกข้อมูล</button>
+
+<hr>
+
+<h3>📋 ประวัติการซ่อมทั้งหมด</h3>
+<table>
+<thead>
+<tr>
+<th>เลขครุภัณฑ์</th>
+<th>ชื่อ</th>
+<th>วันที่ซ่อม</th>
+<th>อาการ</th>
+<th>วิธีแก้</th>
+<th>ผู้ซ่อม</th>
+<th>ค่าใช้จ่าย</th>
+<th>สถานะ</th>
+<th>เสร็จงาน</th>
+<th>จัดการ</th>
+</tr>
+</thead>
+<tbody id="list"></tbody>
+</table>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
